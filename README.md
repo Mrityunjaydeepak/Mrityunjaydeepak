@@ -55,6 +55,7 @@ that need it.
   and responsive UIs with React and Next.js.
 - Apply machine learning techniques to real-world data problems.
 - Write clean, well-tested Java and Python code, with SQL for data-heavy backends.
+- Ship and deploy to production on Vercel and Render, with Docker where it helps.
 
 
 ---

@@ -9,6 +9,7 @@ that need it.
 <p>
   <a href="https://github.com/Mrityunjaydeepak"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/mrityunjay-deepak/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://mrityunjayresume.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:mrityunjaydeepak22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 

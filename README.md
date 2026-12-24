@@ -90,7 +90,7 @@ Full-stack web development, REST API design, Next.js and React, and applying mac
 
 ## 📫 Get in Touch
 
-I'm open to full-stack and backend engineering opportunities — feel free to reach out.
+I'm open to full-stack and backend engineering opportunities — feel free to reach out — I reply to every message.
 
 - **Email:** mrityunjaydeepak22@gmail.com
 - **LinkedIn:** [mrityunjay-deepak](https://www.linkedin.com/in/mrityunjay-deepak/)

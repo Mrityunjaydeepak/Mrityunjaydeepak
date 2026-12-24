@@ -1,3 +1,5 @@
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6A5ACD&height=120&section=header" alt="Banner"/></p>
+
 # Hi, I'm Mrityunjay Deepak 👋
 
 ### Full-Stack Developer | 3+ Years Experience | Java · Python · SQL · Machine Learning

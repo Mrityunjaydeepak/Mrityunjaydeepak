@@ -2,6 +2,8 @@
 
 ### Full-Stack Developer | 3+ Years Experience | Java · Python · SQL · Machine Learning
 
+🟢 Open to full-stack and backend roles
+
 I build reliable, scalable web applications end-to-end — from backend APIs and data
 models to responsive frontends — and bring a machine learning background to problems
 that need it.

@@ -66,6 +66,7 @@ that need it.
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mrityunjaydeepak&show_icons=true&theme=tokyonight&hide_border=true" alt="Mrityunjay's GitHub stats"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Mrityunjaydeepak&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrityunjaydeepak&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 

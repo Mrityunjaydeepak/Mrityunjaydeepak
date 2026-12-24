@@ -48,6 +48,7 @@ that need it.
 
 **Machine Learning**
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-blueviolet?style=flat)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 ---
 

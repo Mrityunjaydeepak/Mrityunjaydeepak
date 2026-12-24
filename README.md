@@ -52,7 +52,7 @@ that need it.
 ## 💼 What I Do
 
 - Design and build full-stack web applications — REST APIs, relational data models,
-  and responsive UIs.
+  and responsive UIs with React and Next.js.
 - Apply machine learning techniques to real-world data problems.
 - Write clean, well-tested Java and Python code, with SQL for data-heavy backends.
 

@@ -56,6 +56,7 @@ that need it.
 - Apply machine learning techniques to real-world data problems.
 - Write clean, well-tested Java and Python code, with SQL for data-heavy backends.
 - Ship and deploy to production on Vercel and Render, with Docker where it helps.
+- Build automation and dashboards that save teams manual work.
 
 
 ---

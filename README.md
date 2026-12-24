@@ -62,6 +62,14 @@ that need it.
 
 ---
 
+## 🔭 Currently Working On
+
+- Full-stack products with Next.js and TypeScript
+- Backend services and automation tooling
+- Learning more about system design and applied machine learning
+
+---
+
 ## 📊 GitHub Stats
 
 <p>

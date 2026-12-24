@@ -104,6 +104,6 @@ I'm open to full-stack and backend engineering opportunities — feel free to re
 - **Email:** mrityunjaydeepak22@gmail.com
 - **LinkedIn:** [mrityunjay-deepak](https://www.linkedin.com/in/mrityunjay-deepak/)
 - **GitHub:** [@Mrityunjaydeepak](https://github.com/Mrityunjaydeepak)
-- **Portfolio:** [mrityunjayresume.vercel.app](https://mrityunjayresume.vercel.app/)
+- **Portfolio:** [mjscript.tech](https://mjscript.tech)
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6A5ACD&height=100&section=footer" alt="Footer"/></p>

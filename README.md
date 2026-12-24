@@ -35,6 +35,9 @@ that need it.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 
+**Tools & Platforms**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
 **Machine Learning**
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-blueviolet?style=flat)
 

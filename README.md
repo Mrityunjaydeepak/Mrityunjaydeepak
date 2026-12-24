@@ -82,6 +82,12 @@ that need it.
 
 ---
 
+## 💬 Ask Me About
+
+Full-stack web development, REST API design, Next.js and React, and applying machine learning to real data.
+
+---
+
 ## 📫 Get in Touch
 
 I'm open to full-stack and backend engineering opportunities — feel free to reach out.

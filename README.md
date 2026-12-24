@@ -17,6 +17,8 @@ that need it.
 
 🌐 Website: [mjscript.tech](https://mjscript.tech)
 
+![Followers](https://img.shields.io/github/followers/Mrityunjaydeepak?style=flat&logo=github)
+
 ![Profile views](https://komarev.com/ghpvc/?username=Mrityunjaydeepak&style=flat&color=0A66C2)
 
 ---
